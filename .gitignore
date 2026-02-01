@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+venv/
+.venv/
+.env
+.DS_Store
+*.log
+*.sqlite
+dummy_invoice.png
+dummy_invoice.pdf
+test_invoice.png
+frontend_test_invoice.png
+verification/
+extracted_invoices.xlsx
